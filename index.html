@@ -1,0 +1,103 @@
+RARESHOP/
+│── index.html
+│── style.css
+│── assets/
+│    ├── logo.png
+│    └── qris.png
+│── README.md
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>RARE SHOP</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <img src="assets/logo.png" alt="Logo RARE SHOP" class="logo">
+    <h1>Selamat Datang di RARE SHOP</h1>
+    <p>Pulsa & Top-up Game dengan mudah dan cepat</p>
+  </header>
+
+  <main>
+    <section class="produk">
+      <h2>Produk Kami</h2>
+      <ul>
+        <li>Pulsa Telkomsel</li>
+        <li>Top-up Mobile Legends</li>
+        <li>Voucher Google Play</li>
+      </ul>
+    </section>
+
+    <section class="checkout">
+      <h2>Pembayaran</h2>
+      <p>Scan QRIS berikut untuk membayar:</p>
+      <img src="assets/qris.png" alt="QRIS Pembayaran" class="qris">
+
+      <form class="order-form">
+        <label for="idgame">ID Game / Nomor HP:</label><br>
+        <input type="text" id="idgame" name="idgame" placeholder="Masukkan ID atau Nomor HP"><br><br>
+        <button type="submit">Kirim Pesanan</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>Hubungi kami via WhatsApp: 0812-XXXX-XXXX</p>
+  </footer>
+</body>
+</html>
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  text-align: center;
+  background: #f9f9f9;
+}
+
+header {
+  background: #222;
+  color: #fff;
+  padding: 20px;
+}
+
+.logo {
+  width: 80px;
+}
+
+.produk, .checkout {
+  margin: 20px;
+  padding: 20px;
+  background: #fff;
+  border-radius: 8px;
+}
+
+.qris {
+  width: 200px;
+  margin-top: 10px;
+}
+
+.order-form {
+  margin-top: 20px;
+}
+
+.order-form input {
+  padding: 8px;
+  width: 250px;
+}
+
+.order-form button {
+  padding: 10px 20px;
+  background: #222;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+
+footer {
+  background: #eee;
+  padding: 10px;
+  font-size: 14px;
+}
